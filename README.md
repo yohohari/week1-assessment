@@ -1,13 +1,13 @@
-# 🐍 Week 1 – Weekly Assessment
-## Python & Data Engineering 🚀
+# Week 1 – Weekly Assessment
+## Python & Data Engineering
 
-📅 **Duration:** 1 Day (Approximately 6 Hours)  
-👨‍💻 **Mode:** Individual Hands-on Assessment  
-🎯 **Topics:** Python, OOP, File Handling, APIs, NumPy, Pandas, Matplotlib, Git & GitHub, Jupyter Notebook.
+**Duration:** 1 Day (Approximately 6 Hours)  
+**Mode:** Individual Hands-on Assessment  
+**Topics:** Python, OOP, File Handling, APIs, NumPy, Pandas, Matplotlib, Git & GitHub, Jupyter Notebook.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This project is part of the Week 1 Python & Data Engineering assessment.
 
@@ -17,9 +17,9 @@ The project demonstrates Python fundamentals, object-oriented programming, file 
 
 ---
 
-## 🎯 Tasks Completed
+## Tasks Completed
 
-### 🟢 Task 1 – Python Core, OOP and Errors
+### Task 1 – Python Core, OOP and Errors
 
 **Concepts Covered:**
 - Functions with default arguments, `*args` and `**kwargs`.
@@ -37,7 +37,7 @@ The project demonstrates Python fundamentals, object-oriented programming, file 
 - Filtered employees based on salary and city.
 - Applied a 10% salary increase using map and lambda.
 
-### 🔵 Task 2 – Files, APIs and Environment
+### Task 2 – Files, APIs and Environment
 
 **Concepts Covered:**
 - Virtual Environment (`venv`).
@@ -56,7 +56,7 @@ The project demonstrates Python fundamentals, object-oriented programming, file 
 - Handled Timeout, ConnectionError and 404 errors.
 - Parsed nested JSON using `.get()`.
 
-### 🟣 Task 3 – NumPy, Pandas and Matplotlib
+### Task 3 – NumPy, Pandas and Matplotlib
 
 **Concepts Covered:**
 - NumPy arrays and broadcasting.
@@ -77,12 +77,12 @@ The project demonstrates Python fundamentals, object-oriented programming, file 
 - Calculated department headcount and salary statistics.
 - Merged employee and department datasets.
 - Created four charts:
-  - 📊 Bar Chart
-  - 📈 Histogram
-  - 🔵 Scatter Plot
-  - 📉 Line Chart
+  - Bar Chart
+  - Histogram
+  - Scatter Plot
+  - Line Chart
 
-### 🟠 Task 4 – Git, Terminal and Jupyter Notebook
+### Task 4 – Git, Terminal and Jupyter Notebook
 
 **Concepts Covered:**
 - Git initialization and repository management.
@@ -108,7 +108,7 @@ The project demonstrates Python fundamentals, object-oriented programming, file 
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 week1-assessment/
@@ -144,29 +144,27 @@ week1-assessment/
 
 ---
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
-### 1️⃣ Clone the Repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yoh o hari/week1-assessment.git
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-Replace the repository URL with your actual GitHub HTTPS URL.
-
-### 2️⃣ Navigate to the Project
+### 2. Navigate to the Project
 
 ```bash
 cd week1-assessment
 ```
 
-### 3️⃣ Create a Virtual Environment
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 4️⃣ Activate Virtual Environment
+### 4. Activate Virtual Environment
 
 **Windows:**
 
@@ -174,21 +172,20 @@ python -m venv .venv
 .venv\Scripts\activate
 ```
 
-### 5️⃣ Install Dependencies
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
 Required libraries:
-
 - pandas
 - numpy
 - matplotlib
 - requests
 - python-dotenv
 
-### 6️⃣ Run Python Files
+### 6. Run Python Files
 
 ```bash
 python main.py
@@ -196,7 +193,7 @@ python main.py
 
 Run the respective Python files from their task folders.
 
-### 7️⃣ Run Jupyter Notebook
+### 7. Run Jupyter Notebook
 
 ```bash
 jupyter notebook
@@ -206,7 +203,7 @@ Open the notebook inside the `notebooks/` folder.
 
 ---
 
-## 🔐 Environment Variables
+## Environment Variables
 
 Create a `.env` file to store API credentials.
 
@@ -214,7 +211,7 @@ Create a `.env` file to store API credentials.
 API_KEY=your_api_key_here
 ```
 
-⚠️ Never commit `.env` files, API keys or passwords to GitHub.
+Never commit `.env` files, API keys or passwords to GitHub.
 
 Add this to `.gitignore`:
 
@@ -227,51 +224,51 @@ __pycache__/
 
 ---
 
-## 📊 Five-Line Summary of Findings
+## Five-Line Summary of Findings
 
-1. 👥 Analysed employee information across Sales, HR, IT and Finance departments.
-2. 💰 Identified employees earning above ₹50,000 using Python filtering operations.
-3. 🧹 Cleaned employee data by handling missing salaries, duplicates and incorrect data types.
-4. 📈 Used NumPy, Pandas and Matplotlib to calculate statistics and visualize employee data.
-5. 🚀 Successfully practised Git branching, commits, Pull Requests and merge conflict resolution.
+1. Analysed employee information across Sales, HR, IT and Finance departments.
+2. Identified employees earning above ₹50,000 using Python filtering operations.
+3. Cleaned employee data by handling missing salaries, duplicates and incorrect data types.
+4. Used NumPy, Pandas and Matplotlib to calculate statistics and visualize employee data.
+5. Practised Git branching, commits, Pull Requests and merge conflict resolution.
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
-| 🐍 Python | Programming |
-| 📊 NumPy | Numerical calculations |
-| 🐼 Pandas | Data analysis and cleaning |
-| 📈 Matplotlib | Data visualization |
-| 🌐 Requests | REST API integration |
-| 📓 Jupyter | Interactive notebooks |
-| 🔧 Git | Version control |
-| 🐙 GitHub | Repository hosting |
-| 💻 VS Code | Code editor |
+| Python | Programming |
+| NumPy | Numerical calculations |
+| Pandas | Data analysis and cleaning |
+| Matplotlib | Data visualization |
+| Requests | REST API integration |
+| Jupyter | Interactive notebooks |
+| Git | Version control |
+| GitHub | Repository hosting |
+| VS Code | Code editor |
 
 ---
 
-## 📸 Submission
+## Submission
 
 The following deliverables are included in the assessment:
 
-- ✅ Python source files.
-- ✅ CSV and JSON output files.
-- ✅ Jupyter Notebook.
-- ✅ Exported Python script.
-- ✅ Data visualization charts.
-- ✅ README documentation.
-- ✅ Git log graph screenshot.
-- ✅ GitHub Pull Request link.
+- Python source files.
+- CSV and JSON output files.
+- Jupyter Notebook.
+- Exported Python script.
+- Data visualization charts.
+- README documentation.
+- Git log graph screenshot.
+- GitHub Pull Request link.
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Week 1 – Python & Data Engineering Trainee**
 
-📚 Learning Python, Data Analysis and Data Engineering.
+Learning Python, Data Analysis and Data Engineering.
 
-⭐ *Learning by Doing – Building Strong Python Fundamentals!*
+**Learning by Doing – Building Strong Python Fundamentals!**
