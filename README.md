@@ -1,5 +1,5 @@
 # Week 1 – Weekly Assessment
-## Python & Data Engineering
+## Python 
 
 **Duration:** 1 Day (Approximately 6 Hours)  
 **Mode:** Individual Hands-on Assessment  
@@ -267,7 +267,7 @@ The following deliverables are included in the assessment:
 
 ## Author
 
-**Week 1 – Python & Data Engineering Trainee**
+**Week 1 – Python 
 
 Learning Python, Data Analysis and Data Engineering.
 
